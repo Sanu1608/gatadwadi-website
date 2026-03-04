@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gatadwadi Grampanchayat Online Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="branding">
+          <h1>Gatadwadi Grampanchayat</h1>
+          <p class="tagline">घरपट्टी, पाणीपट्टी ऑनलाइन भरणा व तक्रार पेटी</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-text">
+            <h2>Gatadwadi Grampanchayat Online Services</h2>
+            <p>
+              आपली <strong>घरपट्टी</strong> व <strong>पाणीपट्टी</strong> सुरक्षितपणे ऑनलाइन भरा आणि
+              तक्रारी थेट ग्रामपंचायतीकडे नोंदवा.
+            </p>
+          </div>
+        </section>
+
+        <section class="tabs">
+          <button class="tab-button active" data-tab="gharpattti">घरपट्टी भरणा</button>
+          <button class="tab-button" data-tab="panipatti">पाणीपट्टी भरणा</button>
+          <button class="tab-button" data-tab="complaint">तक्रार पेटी</button>
+        </section>
+
+        <section class="cards">
+          <div class="card active" id="tab-gharpattti">
+            <h3>घरपट्टी भरणा</h3>
+            <form id="gharpattti-form" class="form">
+              <div class="form-grid">
+                <label>
+                  पूर्ण नाव*
+                  <input type="text" name="name" required />
+                </label>
+                <label>
+                  मोबाईल क्रमांक
+                  <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" />
+                </label>
+                <label>
+                  घर क्रमांक
+                  <input type="text" name="houseNumber" />
+                </label>
+                <label>
+                  वर्ष*
+                  <input type="number" name="year" min="2000" max="2100" required />
+                </label>
+                <label>
+                  रक्कम (₹)*
+                  <input type="number" name="amount" min="1" step="1" required />
+                </label>
+                <label>
+                  भरणा पद्धत
+                  <select name="paymentMode">
+                    <option value="">निवडा</option>
+                    <option value="cash">रोख</option>
+                    <option value="upi">यूपीआय</option>
+                    <option value="bank-transfer">बँक ट्रान्सफर</option>
+                    <option value="other">इतर</option>
+                  </select>
+                </label>
+                <label>
+                  ट्रान्झॅक्शन आयडी / संदर्भ क्रमांक
+                  <input type="text" name="transactionId" />
+                </label>
+                <label class="full-width">
+                  टिप्पणी
+                  <textarea name="remarks" rows="2"></textarea>
+                </label>
+              </div>
+              <div class="qr-section">
+                <div class="qr-text">
+                  <strong>टप्पा १:</strong> खालील UPI QR कोड स्कॅन करून आपल्या UPI ऍपमधून भरणा करा.
+                  <br />
+                  <strong>टप्पा २:</strong> वरील फॉर्ममध्ये ट्रान्झॅक्शन / संदर्भ क्रमांक लिहून सबमिट करा.
+                </div>
+                <div class="qr-box">
+                  <img
+                    src="upi-qr.png"
+                    alt="Gatadwadi Grampanchayat UPI QR"
+                    class="qr-image"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                  />
+                  <div class="qr-placeholder">
+                    UPI QR प्रतिमा आढळली नाही.
+                    <br />
+                    कृपया प्रकल्पातील <code>public</code> फोल्डरमध्ये <code>upi-qr.png</code> ही फाईल ठेवा.
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="primary-button">घरपट्टी भरणा सबमिट करा</button>
+            </form>
+          </div>
+
+          <div class="card" id="tab-panipatti">
+            <h3>पाणीपट्टी भरणा</h3>
+            <form id="panipatti-form" class="form">
+              <div class="form-grid">
+                <label>
+                  पूर्ण नाव*
+                  <input type="text" name="name" required />
+                </label>
+                <label>
+                  मोबाईल क्रमांक
+                  <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" />
+                </label>
+                <label>
+                  घर क्रमांक
+                  <input type="text" name="houseNumber" />
+                </label>
+                <label>
+                  वर्ष*
+                  <input type="number" name="year" min="2000" max="2100" required />
+                </label>
+                <label>
+                  रक्कम (₹)*
+                  <input type="number" name="amount" min="1" step="1" required />
+                </label>
+                <label>
+                  भरणा पद्धत
+                  <select name="paymentMode">
+                    <option value="">निवडा</option>
+                    <option value="cash">रोख</option>
+                    <option value="upi">यूपीआय</option>
+                    <option value="bank-transfer">बँक ट्रान्सफर</option>
+                    <option value="other">इतर</option>
+                  </select>
+                </label>
+                <label>
+                  ट्रान्झॅक्शन आयडी / संदर्भ क्रमांक
+                  <input type="text" name="transactionId" />
+                </label>
+                <label class="full-width">
+                  टिप्पणी
+                  <textarea name="remarks" rows="2"></textarea>
+                </label>
+              </div>
+              <div class="qr-section">
+                <div class="qr-text">
+                  <strong>टप्पा १:</strong> खालील UPI QR कोड स्कॅन करून आपल्या UPI ऍपमधून भरणा करा.
+                  <br />
+                  <strong>टप्पा २:</strong> वरील फॉर्ममध्ये ट्रान्झॅक्शन / संदर्भ क्रमांक लिहून सबमिट करा.
+                </div>
+                <div class="qr-box">
+                  <img
+                    src="upi-qr.png"
+                    alt="Gatadwadi Grampanchayat UPI QR"
+                    class="qr-image"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                  />
+                  <div class="qr-placeholder">
+                    UPI QR प्रतिमा आढळली नाही.
+                    <br />
+                    कृपया प्रकल्पातील <code>public</code> फोल्डरमध्ये <code>upi-qr.png</code> ही फाईल ठेवा.
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="primary-button">पाणीपट्टी भरणा सबमिट करा</button>
+            </form>
+          </div>
+
+          <div class="card" id="tab-complaint">
+            <h3>तक्रार पेटी</h3>
+            <form id="complaint-form" class="form">
+              <div class="form-grid">
+                <label>
+                  नाव
+                  <input type="text" name="name" placeholder="रिकामे ठेवू शकता" />
+                </label>
+                <label>
+                  मोबाईल क्रमांक
+                  <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" />
+                </label>
+                <label>
+                  विषय*
+                  <input type="text" name="subject" required />
+                </label>
+                <label>
+                  प्रकार
+                  <select name="category">
+                    <option value="Water">पाणी</option>
+                    <option value="Road">रस्ता</option>
+                    <option value="Street Light">रस्त्यावरील लाईट</option>
+                    <option value="Sanitation">स्वच्छता</option>
+                    <option value="Other" selected>इतर</option>
+                  </select>
+                </label>
+                <label class="full-width">
+                  तक्रारीचा तपशील*
+                  <textarea name="description" rows="4" required></textarea>
+                </label>
+              </div>
+              <button type="submit" class="primary-button">तक्रार सबमिट करा</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="notifications" id="notification"></section>
+
+        <section class="info">
+          <h3>महत्वाची माहिती</h3>
+          <ul>
+            <li>ऑनलाइन भरणा करताना UPI / बँक ट्रान्झॅक्शन आयडी जवळ ठेवा.</li>
+            <li>
+              सबमिट केलेली माहिती सुरक्षितरीत्या साठवली जाते व फक्त अधिकृत ग्रामपंचायत सदस्यांनाच
+              उपलब्ध असते.
+            </li>
+            <li>नाव न भरता देखील तुम्ही तक्रार नोंदवू शकता.</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© <span id="year"></span> Gatadwadi Grampanchayat. सर्व हक्क राखीव.</p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

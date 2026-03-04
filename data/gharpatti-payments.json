@@ -1,0 +1,14 @@
+[
+  {
+    "type": "gharpatti",
+    "name": "sanika",
+    "mobile": "7498948689",
+    "houseNumber": "10",
+    "amount": 500,
+    "year": 2025,
+    "paymentMode": "upi",
+    "transactionId": "abc12345",
+    "remarks": "completed",
+    "createdAt": "2026-03-04T04:28:43.921Z"
+  }
+]

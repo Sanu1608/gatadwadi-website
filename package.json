@@ -1,0 +1,21 @@
+{
+  "name": "gatadvadi-village-portal",
+  "version": "1.0.0",
+  "description": "Gatadvadi village website for gharpatti payment, panipatti payment, and complaint box.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "gatadvadi",
+    "village",
+    "gharpattti",
+    "panipatti",
+    "complaints"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
